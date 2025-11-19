@@ -1,0 +1,5 @@
+{
+  "name": "Diablo Studio Manager",
+  "description": "A booking management system for a recording studio with Admin and Producer roles, handling scheduling, blocking, and studio status.",
+  "requestFramePermissions": []
+}
